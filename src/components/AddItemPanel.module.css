@@ -1,0 +1,58 @@
+.formCard {
+  background: var(--bg-secondary);
+  border-radius: var(--radius);
+  border: 0.5px solid var(--border);
+  padding: 20px;
+}
+
+.sectionTitle {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.cancelBtn {
+  padding: 8px 16px;
+}
+
+.primaryBtn {
+  background: var(--text);
+  color: var(--bg);
+  border-color: transparent;
+  padding: 8px 16px;
+}
+
+.primaryBtn:hover { opacity: 0.88; background: var(--text); }

@@ -1,0 +1,162 @@
+.formCard {
+  background: var(--bg-secondary);
+  border-radius: var(--radius);
+  border: 0.5px solid var(--border);
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.actions { display: flex; justify-content: flex-end; }
+
+.primaryBtn {
+  background: var(--text);
+  color: var(--bg);
+  border-color: transparent;
+  padding: 8px 16px;
+}
+
+.primaryBtn:hover { opacity: 0.88; background: var(--text); }
+
+.catGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--gap);
+}
+
+.catCard {
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.catCard:hover { border-color: var(--border-hover); }
+
+.catName {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.barWrap {
+  height: 5px;
+  background: var(--bg-secondary);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.catMeta {
+  font-size: 11px;
+  font-family: var(--mono);
+  color: var(--text-secondary);
+  display: flex;
+  justify-content: space-between;
+}
+
+.empty {
+  text-align: center;
+  padding: 30px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.catCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.editBtn {
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  color: var(--text-secondary);
+  border: 0.5px solid var(--border);
+  background: none;
+  cursor: pointer;
+  font-family: var(--mono);
+}
+
+.editBtn:hover {
+  color: var(--text);
+  border-color: var(--border-hover);
+  background: none;
+  transform: none;
+}
+
+.editing {
+  border-color: var(--border-hover);
+}
+
+.editForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.editActions {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.saveBtn {
+  flex: 1;
+  padding: 7px;
+  background: var(--text);
+  color: var(--bg);
+  border-color: transparent;
+  font-size: 13px;
+}
+
+.saveBtn:hover { opacity: 0.88; background: var(--text); }
+
+.cancelEditBtn {
+  flex: 1;
+  padding: 7px;
+  font-size: 13px;
+}

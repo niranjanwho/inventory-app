@@ -1,0 +1,132 @@
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.filters input { flex: 1; }
+.filters select { width: 180px; }
+
+.tableWrap {
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 80px;
+  padding: 10px 16px;
+  background: var(--bg-secondary);
+  border-bottom: 0.5px solid var(--border);
+  gap: 0;
+}
+
+.tableHeader span {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 80px;
+  padding: 10px 16px;
+  border-bottom: 0.5px solid var(--border);
+  align-items: center;
+  transition: background 0.1s;
+  gap: 0;
+}
+
+.row:last-child { border-bottom: none; }
+.row:hover { background: var(--bg-secondary); }
+
+.itemName {
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.catName {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-family: var(--mono);
+}
+
+.qty {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.qty.low { color: var(--red-text); }
+.qty.ok  { color: var(--green-text); }
+.qty.full { color: var(--blue-text); }
+
+.max {
+  font-size: 11px;
+  font-family: var(--mono);
+  color: var(--text-secondary);
+}
+
+.barCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.barTrack {
+  flex: 1;
+  height: 5px;
+  background: var(--bg-secondary);
+  border-radius: 3px;
+  overflow: hidden;
+  min-width: 40px;
+}
+
+.bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.pct {
+  font-size: 11px;
+  font-family: var(--mono);
+  color: var(--text-secondary);
+  min-width: 30px;
+}
+
+.actions { display: flex; gap: 6px; }
+
+.adjBtn {
+  height: 28px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 0.5px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.12s, transform 0.1s;
+}
+
+.adjBtn:active { transform: scale(0.93); }
+
+.empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-secondary);
+}
+
+.emptyIcon {
+  font-size: 32px;
+  margin-bottom: 10px;
+  opacity: 0.4;
+}
+
+.empty p { font-size: 13px; }

@@ -1,0 +1,53 @@
+.popup {
+  position: fixed;
+  z-index: 100;
+  background: var(--bg);
+  border: 0.5px solid var(--border-hover);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  padding: 14px;
+  min-width: 230px;
+}
+
+.title {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  font-family: var(--mono);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.amtInput {
+  width: 72px !important;
+  font-family: var(--mono) !important;
+  text-align: center;
+}
+
+.btn {
+  padding: 7px 12px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.add {
+  color: var(--green-text);
+  border-color: var(--green-border);
+}
+
+.add:hover { background: var(--green-bg); }
+
+.sub {
+  color: var(--red-text);
+  border-color: var(--red-border);
+}
+
+.sub:hover { background: var(--red-bg); }
